@@ -38,5 +38,6 @@ public class AccessRightCheker {
         String DeleteResult=(input&Delete)!=0?"Yes":"No";
 
         System.out.println("Code "+input +" -> View : "+viewResult+" | Edit : "+EditResult+" | Delete : "+DeleteResult);
+        sc.close();
     }
 }
